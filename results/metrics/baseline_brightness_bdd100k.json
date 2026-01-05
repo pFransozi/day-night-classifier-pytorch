@@ -1,0 +1,171 @@
+{
+  "threshold": 0.2669962797473049,
+  "val_acc": 0.9789799072642967,
+  "test_acc": 0.9774681615326004,
+  "test_f1": 0.9735935706084959,
+  "confusion_matrix": [
+    [
+      5164,
+      94
+    ],
+    [
+      113,
+      3816
+    ]
+  ],
+  "n_test": 9187,
+  "n_errors": 207,
+  "tag": "bdd100k",
+  "top_errors": [
+    {
+      "path": "data/raw/bdd100k/images/val/baf019d9-986608ff.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.32502941748398784
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b7bb0d6e-19d84993.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.24927996060151103
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/bfc62f16-f0cc96d9.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.24346612355011943
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c2d051a0-33d3efce.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.2430682625462437
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c6bb8a0c-bdba1c5d.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.2112335790107822
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c2050b3c-55dd8c44.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.20934799724918363
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c65d48bf-e65698bd.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.2058499533842182
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b3c4e98b-2788a3e8.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.20543243029814717
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/be94df25-464ac4f8.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.19678541311722753
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c64d4efa-0a2488a5.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.18440716752511022
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c540d300-35f80d81.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.18309028485518453
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/be22a1e1-cbcd82a6.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.18289431223374364
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/ca3e6e3d-cc5275dd.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.18093302884799
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c588f35b-79bd69fe.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.1778623904873753
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b5a4b486-35c3edb4.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.17706997653740886
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/bc9b5bfb-51ebcf39.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.17669566759568212
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b5465c6e-45c537f7.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.17609713265400884
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c06be53b-be47b965.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.17444389352303502
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c9e4a2e8-e29e53ec.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.17122684457999227
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b83869a3-7fc42be5.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.16252178737622258
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b6ea1520-1bd7b870.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.16167192122239116
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/be278041-2173a980.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.16084070464867595
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c65d48bf-92b77f49.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.15969482103091237
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/b5be6006-83d630d5.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.1595787633369541
+    },
+    {
+      "path": "data/raw/bdd100k/images/val/c14dc226-1d699f84.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.15953291991454122
+    }
+  ]
+}

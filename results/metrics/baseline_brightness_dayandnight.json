@@ -1,0 +1,51 @@
+{
+  "threshold": 0.35528800685202055,
+  "val_acc": 0.9722222222222222,
+  "test_acc": 0.96875,
+  "test_f1": 0.9685534591194969,
+  "confusion_matrix": [
+    [
+      78,
+      2
+    ],
+    [
+      3,
+      77
+    ]
+  ],
+  "n_test": 160,
+  "n_errors": 5,
+  "tag": "dayandnight",
+  "top_errors": [
+    {
+      "path": "data/raw/day_night_images/test/night/20151103_194033.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.23038854401315279
+    },
+    {
+      "path": "data/raw/day_night_images/test/night/20151103_204026.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.2243358711501462
+    },
+    {
+      "path": "data/raw/day_night_images/test/night/20151119_024602.jpg",
+      "y_true": 1,
+      "y_pred": 0,
+      "score": 0.03240581553186006
+    },
+    {
+      "path": "data/raw/day_night_images/test/day/20151102_234934.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.028804339955200486
+    },
+    {
+      "path": "data/raw/day_night_images/test/day/20151102_221942.jpg",
+      "y_true": 0,
+      "y_pred": 1,
+      "score": 0.02310822207724028
+    }
+  ]
+}

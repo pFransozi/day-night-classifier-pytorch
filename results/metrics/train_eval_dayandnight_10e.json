@@ -1,0 +1,42 @@
+{
+  "checkpoint": "results/checkpoints/best_dayandnight_10e.pt",
+  "best_val_acc": 1.0,
+  "test": {
+    "acc": 0.975,
+    "f1": 0.975
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.43270548476892357,
+      "acc": 0.9444444444444444,
+      "f1": 0.9411764705882353
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.19535897730612287,
+      "acc": 1.0,
+      "f1": 1.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0923373694805538,
+      "acc": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "tag": "dayandnight_10e",
+  "args": {
+    "csv": "data/splits_dayandnight.csv",
+    "epochs": 3,
+    "lr": 0.0001,
+    "batch": 32,
+    "img_size": 224,
+    "seed": 42,
+    "device": "auto",
+    "model": "torchvision",
+    "pretrained": true,
+    "freeze_backbone": false,
+    "tag": "dayandnight_10e"
+  }
+}
